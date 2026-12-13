@@ -231,17 +231,3 @@ The complete repository can also be downloaded or cloned using:
 This project was completed as a collaborative academic project during the Artificial Intelligence and Business Analytics undergraduate program at the University of South Florida.
 
 The project demonstrates the application of data visualization, business intelligence, and analytical reasoning to complex healthcare system challenges using publicly available information.
-
-## Author
-
-**William Murphy**
-
-B.S. Artificial Intelligence and Business Analytics  
-University of South Florida
-
-- [LinkedIn](https://www.linkedin.com/in/william-murphy-7a521132a/)
-- [GitHub](https://github.com/williamfmurphyiii)
-
----
-
-*This project was developed for educational and analytical purposes and is not intended to provide clinical or medical recommendations.*
